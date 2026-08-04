@@ -35,6 +35,20 @@ function closeProjectModal() {
   document.body.style.overflow = '';
 }
 
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    const filter = btn.dataset.filter;
+    projectCards.forEach(card => {
+      const show = filter === 'all' || card.dataset.category === filter;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+
 document.querySelectorAll('.project-card').forEach(card => {
   card.addEventListener('click', () => openProjectModal(card));
   card.addEventListener('keydown', e => {

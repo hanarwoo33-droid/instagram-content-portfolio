@@ -41,9 +41,9 @@
     <div class="hero-inner">
       <p class="eyebrow">Content Strategist &amp; Visual Designer</p>
       <h1 class="hero-title">
-        인스타그램<br>
-        <span class="outline">콘텐츠</span>를<br>
-        기획하고 <span class="highlight">디자인</span>합니다
+        브랜드가 전하는<br>
+        <span class="outline">메시지</span>를<br>
+        콘텐츠로 <span class="highlight">완성</span>합니다
       </h1>
       <p class="hero-sub">
         브랜드의 톤앤매너부터 피드 그리드, 릴스 스토리보드까지 —
@@ -86,123 +86,346 @@
       <p class="eyebrow">Selected Work</p>
       <h2>프로젝트</h2>
       <p class="section-note">
-        ✎ 아래 카드는 예시 템플릿입니다. 실제 프로젝트 이미지와 설명으로 교체해서 사용하세요. 카드를 클릭하면 상세 이미지를 볼 수 있습니다.
+        ✎ 탭으로 카테고리를 필터링하고, 카드를 클릭하면 상세 이미지를 볼 수 있습니다. 이미지는 준비되는 대로 images 폴더에 추가해주세요.
       </p>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-btn is-active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="sns">SNS 콘텐츠</button>
+      <button class="filter-btn" data-filter="detail">상세페이지</button>
+      <button class="filter-btn" data-filter="editorial">편집</button>
+      <button class="filter-btn" data-filter="web">웹사이트</button>
     </div>
 
     <div class="project-grid">
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="sns">
         <div class="project-cover cover-1">
           <span class="project-num">01</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>기획</span><span>피드 디자인</span></div>
-          <h3>프로젝트 타이틀 01</h3>
-          <p>브랜드 톤앤매너 설정부터 3개월 콘텐츠 캘린더, 9-grid 피드 레이아웃까지 기획한 작업입니다. 여기에 프로젝트 개요를 적어주세요.</p>
+          <div class="tags"><span>SNS 콘텐츠</span></div>
+          <h3>미피카페</h3>
+          <p>미피카페 인스타그램 계정의 피드 콘텐츠를 기획하고 디자인했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-1"><span>이미지 1<br><small>images/project1-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-1"><span>이미지 2<br><small>images/project1-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-1"><span>이미지 3<br><small>images/project1-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-1"><span>이미지 1<br><small>images/mipi-cafe-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-1"><span>이미지 2<br><small>images/mipi-cafe-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
         </div>
       </article>
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="sns">
         <div class="project-cover cover-2">
           <span class="project-num">02</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>릴스</span><span>브랜딩</span></div>
-          <h3>프로젝트 타이틀 02</h3>
-          <p>제품 런칭에 맞춘 릴스 시리즈 스토리보드와 썸네일 디자인 시스템을 구축했습니다. 여기에 프로젝트 개요를 적어주세요.</p>
+          <div class="tags"><span>SNS 콘텐츠</span><span>브랜딩</span></div>
+          <h3>GREF 컨텐츠</h3>
+          <p>대한제강 그레프(GREF) 브랜드 SNS 콘텐츠 기획부터 디자인, 운영까지 진행했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-2"><span>이미지 1<br><small>images/project2-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-2"><span>이미지 2<br><small>images/project2-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-2"><span>이미지 3<br><small>images/project2-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-2"><span>이미지 1<br><small>images/gref-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-2"><span>이미지 2<br><small>images/gref-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
         </div>
       </article>
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="sns">
         <div class="project-cover cover-3">
           <span class="project-num">03</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>피드 디자인</span><span>기획</span></div>
-          <h3>프로젝트 타이틀 03</h3>
-          <p>시즌 캠페인을 위한 무드보드부터 카드뉴스 템플릿, 캡션 가이드라인까지 전체 콘텐츠 패키지를 설계했습니다.</p>
+          <div class="tags"><span>SNS 콘텐츠</span></div>
+          <h3>어뮤즈빌라</h3>
+          <p>어뮤즈빌라 계정의 SNS 콘텐츠를 기획하고 디자인했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-3"><span>이미지 1<br><small>images/project3-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-3"><span>이미지 2<br><small>images/project3-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-3"><span>이미지 3<br><small>images/project3-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-3"><span>이미지 1<br><small>images/amuse-villa-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-3"><span>이미지 2<br><small>images/amuse-villa-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
         </div>
       </article>
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="detail">
         <div class="project-cover cover-4">
+          <img src="images/collagen-thumb.jpg" alt="저분자 피쉬콜라겐 썸네일">
           <span class="project-num">04</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>브랜딩</span><span>피드 디자인</span></div>
-          <h3>프로젝트 타이틀 04</h3>
-          <p>신규 브랜드의 인스타그램 아이덴티티 — 컬러 시스템, 타이포그래피, 콘텐츠 필러를 정의한 프로젝트입니다.</p>
+          <div class="tags"><span>상세페이지</span><span>건강기능식품</span></div>
+          <h3>저분자 피쉬콜라겐</h3>
+          <p>저분자 피쉬콜라겐 제품의 상세페이지를 디자인했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-4"><span>이미지 1<br><small>images/project4-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-4"><span>이미지 2<br><small>images/project4-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-4"><span>이미지 3<br><small>images/project4-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot"><img src="images/collagen-1.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 1"></div>
+          <div class="gallery-shot"><img src="images/collagen-2.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 2"></div>
+          <div class="gallery-shot"><img src="images/collagen-3.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 3"></div>
+          <div class="gallery-shot"><img src="images/collagen-4.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 4"></div>
+          <div class="gallery-shot"><img src="images/collagen-5.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 5"></div>
+          <div class="gallery-shot"><img src="images/collagen-6.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 6"></div>
+          <div class="gallery-shot"><img src="images/collagen-7.jpg" alt="저분자 피쉬콜라겐 상세페이지 이미지 7"></div>
+          <div class="gallery-shot"><img src="images/collagen-8.gif" alt="저분자 피쉬콜라겐 상세페이지 이미지 8"></div>
+          <div class="gallery-shot"><img src="images/collagen-9.gif" alt="저분자 피쉬콜라겐 상세페이지 이미지 9"></div>
         </div>
       </article>
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="detail">
         <div class="project-cover cover-5">
           <span class="project-num">05</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>릴스</span><span>기획</span></div>
-          <h3>프로젝트 타이틀 05</h3>
-          <p>주간 콘텐츠 기획안과 릴스 후크 스크립트를 작성하고, 실제 퍼포먼스 데이터를 기반으로 포맷을 개선했습니다.</p>
+          <div class="tags"><span>상세페이지</span><span>건강기능식품</span></div>
+          <h3>패밀리 생유산균 플러스</h3>
+          <p>패밀리 생유산균 플러스 제품의 상세페이지를 디자인했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-5"><span>이미지 1<br><small>images/project5-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-5"><span>이미지 2<br><small>images/project5-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-5"><span>이미지 3<br><small>images/project5-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-5"><span>이미지 1<br><small>images/lactic-plus-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-5"><span>이미지 2<br><small>images/lactic-plus-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
         </div>
       </article>
 
-      <article class="project-card" tabindex="0">
+      <article class="project-card" tabindex="0" data-category="detail">
         <div class="project-cover cover-6">
           <span class="project-num">06</span>
         </div>
         <div class="project-info">
-          <div class="tags"><span>브랜딩</span><span>기획</span></div>
-          <h3>프로젝트 타이틀 06</h3>
-          <p>리브랜딩 프로젝트의 일환으로 톤앤매너 가이드와 콘텐츠 아카이브 재정비를 진행했습니다.</p>
+          <div class="tags"><span>상세페이지</span><span>건강기능식품</span></div>
+          <h3>이가락 흑마늘</h3>
+          <p>이가락 흑마늘 제품의 상세페이지를 디자인했습니다.</p>
         </div>
         <div class="project-detail" hidden>
-          <div class="gallery-shot cover-6"><span>이미지 1<br><small>images/project6-1.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-6"><span>이미지 2<br><small>images/project6-2.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
-          <div class="gallery-shot cover-6"><span>이미지 3<br><small>images/project6-3.jpg</small></span></div>
-          <p class="gallery-caption">이 이미지에 대한 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-6"><span>이미지 1<br><small>images/black-garlic-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-6"><span>이미지 2<br><small>images/black-garlic-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-1">
+          <span class="project-num">07</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>헤어케어</span></div>
+          <h3>편림초 마이크로바이옴 샴푸</h3>
+          <p>편림초 마이크로바이옴 샴푸의 상세페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-1"><span>이미지 1<br><small>images/shampoo-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-1"><span>이미지 2<br><small>images/shampoo-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-2">
+          <span class="project-num">08</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>패키지</span></div>
+          <h3>편림치약</h3>
+          <p>편림치약의 상세페이지와 패키지 디자인을 함께 진행했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-2"><span>이미지 1<br><small>images/toothpaste-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-2"><span>이미지 2<br><small>images/toothpaste-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-3">
+          <span class="project-num">09</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>패키지</span></div>
+          <h3>탄모칫솔</h3>
+          <p>탄모칫솔의 상세페이지와 패키지 디자인을 함께 진행했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-3"><span>이미지 1<br><small>images/toothbrush-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-3"><span>이미지 2<br><small>images/toothbrush-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-4">
+          <span class="project-num">10</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>패키지</span></div>
+          <h3>편림초 비누</h3>
+          <p>편림초 비누의 상세페이지와 패키지 디자인을 함께 진행했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-4"><span>이미지 1<br><small>images/soap-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-4"><span>이미지 2<br><small>images/soap-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-5">
+          <span class="project-num">11</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>패키지</span></div>
+          <h3>올라잍 화장석</h3>
+          <p>올라잍 화장석의 상세페이지와 패키지 디자인을 함께 진행했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-5"><span>이미지 1<br><small>images/ollait-stone-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-5"><span>이미지 2<br><small>images/ollait-stone-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-6">
+          <span class="project-num">12</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>생활용품</span></div>
+          <h3>릴리소다</h3>
+          <p>릴리소다 제품의 상세페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-6"><span>이미지 1<br><small>images/lily-soda-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-6"><span>이미지 2<br><small>images/lily-soda-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="detail">
+        <div class="project-cover cover-1">
+          <span class="project-num">13</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>상세페이지</span><span>생활용품</span></div>
+          <h3>전기충격기</h3>
+          <p>전기충격기 제품의 상세페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-1"><span>이미지 1<br><small>images/stun-gun-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-1"><span>이미지 2<br><small>images/stun-gun-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="editorial">
+        <div class="project-cover cover-2">
+          <span class="project-num">14</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>편집</span><span>카탈로그</span></div>
+          <h3>코메리 카탈로그</h3>
+          <p>코메리 브랜드 카탈로그를 기획하고 편집 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-2"><span>이미지 1<br><small>images/komery-catalog-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-2"><span>이미지 2<br><small>images/komery-catalog-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="editorial">
+        <div class="project-cover cover-3">
+          <span class="project-num">15</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>편집</span><span>카탈로그</span></div>
+          <h3>에스비이엔지 카탈로그</h3>
+          <p>에스비이엔지 카탈로그를 기획하고 편집 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-3"><span>이미지 1<br><small>images/sbeng-catalog-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-3"><span>이미지 2<br><small>images/sbeng-catalog-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="editorial">
+        <div class="project-cover cover-4">
+          <span class="project-num">16</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>편집</span><span>포스터·엽서</span></div>
+          <h3>도시재생지원센터 포스터·엽서</h3>
+          <p>도시재생지원센터의 홍보 포스터와 엽서를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-4"><span>이미지 1<br><small>images/urban-regen-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-4"><span>이미지 2<br><small>images/urban-regen-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="web">
+        <div class="project-cover cover-5">
+          <span class="project-num">17</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>웹사이트</span></div>
+          <h3>ops</h3>
+          <p>OPS 브랜드 홈페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-5"><span>이미지 1<br><small>images/ops-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-5"><span>이미지 2<br><small>images/ops-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="web">
+        <div class="project-cover cover-6">
+          <span class="project-num">18</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>웹사이트</span></div>
+          <h3>누네빛안과</h3>
+          <p>누네빛안과 홈페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-6"><span>이미지 1<br><small>images/nunevit-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-6"><span>이미지 2<br><small>images/nunevit-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+        </div>
+      </article>
+
+      <article class="project-card" tabindex="0" data-category="web">
+        <div class="project-cover cover-1">
+          <span class="project-num">19</span>
+        </div>
+        <div class="project-info">
+          <div class="tags"><span>웹사이트</span></div>
+          <h3>아는마음 한의원</h3>
+          <p>아는마음 한의원 홈페이지를 디자인했습니다.</p>
+        </div>
+        <div class="project-detail" hidden>
+          <div class="gallery-shot cover-1"><span>이미지 1<br><small>images/aneun-maeum-1.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
+          <div class="gallery-shot cover-1"><span>이미지 2<br><small>images/aneun-maeum-2.jpg</small></span></div>
+          <p class="gallery-caption">이미지 설명을 적어주세요.</p>
         </div>
       </article>
 
@@ -226,12 +449,15 @@
           그 위에 일관된 비주얼 언어를 입혀 하나의 완성된 채널로 만드는 일을 합니다.
         </p>
         <p>
-          이 문단을 본인의 소개, 경력, 강점으로 교체해주세요.
+          대한제강 그레프(GREF)에서는 브랜드 SNS 콘텐츠의 기획부터 제작, 운영까지 전담했고,
+          우리즈에서는 디자인팀 디렉터로 브랜드 비주얼 전반을 총괄했습니다.
+          10년이 넘는 시간 동안 SNS 콘텐츠, 브랜드 아이덴티티, 웹·인쇄물 디자인을 넘나들며
+          쌓아온 경험을 하나의 흐름으로 엮어내는 것이 저의 강점입니다.
         </p>
         <ul class="stat-list">
-          <li><strong>30+</strong><span>완료한 프로젝트</span></li>
-          <li><strong>12</strong><span>협업 브랜드</span></li>
-          <li><strong>3년</strong><span>콘텐츠 기획 경력</span></li>
+          <li><strong>10년+</strong><span>시각디자인 실무 경력</span></li>
+          <li><strong>6개</strong><span>협업 브랜드·회사</span></li>
+          <li><strong>SNS·브랜딩</strong><span>콘텐츠 기획 &amp; 디자인</span></li>
         </ul>
       </div>
     </div>
